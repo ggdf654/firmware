@@ -165,8 +165,8 @@ void _post_setup_gpio() {
     // the value set in _setup_gpio(). For CYD variants with TFT_INVERSION_ON,
     // the init() sequence sends INVON; we send INVOFF here to ensure normal colors.
 #ifdef TFT_INVERSION_ON
-    bruceConfig.colorInverted = 0;
-    tft.invertDisplay(0);
+    bruceConfig.colorInverted = 1;
+    tft.invertDisplay(1);
 #else
     bruceConfig.colorInverted = 1;
     tft.invertDisplay(1);
